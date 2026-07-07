@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Água Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <h1>Água Digital</h1>
+        <p>Conscientização sobre o desperdício de água</p>
+    </header>
+
+    <nav>
+        <a href="#revista">Revista</a>
+        <a href="#infografico">Infográfico</a>
+        <a href="#calculadora">Calculadora</a>
+    </nav>
+
+    <main>
+
+        <section class="card" id="revista">
+            <h2>Revista Digital</h2>
+            <div class="revista">
+
+        <div class="pagina">
+            <h3>Página 1</h3>
+            <h1>Água é Vida</h1>
+            <p><strong>Revista Digital sobre o desperdício de água</strong></p>
+
+            <img src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?w=900" alt="Água">
+
+            <p>
+                A água é um dos recursos naturais mais importantes do planeta.
+                Nesta revista você conhecerá os problemas causados pelo desperdício
+                e aprenderá maneiras simples de economizar água no dia a dia.
+            </p>
+        </div>
+
+        <div class="pagina">
+            <h3>O que é água potável?</h3>
+
+            <p>
+                Água potável é aquela própria para o consumo humano. Embora o planeta
+                possua muita água, apenas uma pequena parte pode ser utilizada pelas pessoas.
+            </p>
+
+            <p>
+                Por isso devemos utilizá-la com responsabilidade, evitando desperdícios
+                e preservando rios, lagos e nascentes.
+            </p>
+        </div>
+
+        <div class="pagina">
+            <h3>Como desperdiçamos água?</h3>
+
+            <ul>
+                <li>🚿 Banhos muito demorados.</li>
+                <li>🚰 Escovar os dentes com a torneira aberta.</li>
+                <li>🚗 Lavar carros usando mangueira.</li>
+                <li>🏡 Lavar calçadas com água potável.</li>
+                <li>💧 Ignorar vazamentos.</li>
+            </ul>
+
+            <p>
+                Pequenos hábitos podem desperdiçar centenas de litros todos os dias.
+            </p>
+        </div>
+
+        <div class="pagina">
+            <h3>Curiosidades</h3>
+
+            <ul>
+                <li>💦 Um banho de 15 minutos pode gastar mais de 130 litros de água.</li>
+                <li>💧 Uma torneira pingando desperdiça milhares de litros por ano.</li>
+                <li>🌎 Menos de 1% da água do planeta está disponível para consumo humano.</li>
+                <li>🌱 Economizar água ajuda também a economizar energia.</li>
+            </ul>
+        </div>
+
+        <div class="pagina">
+            <h3>Como economizar?</h3>
+
+            <ul>
+                <li>✔ Feche a torneira ao escovar os dentes.</li>
+                <li>✔ Tome banhos de até 5 minutos.</li>
+                <li>✔ Use balde para lavar o carro.</li>
+                <li>✔ Aproveite água da chuva.</li>
+                <li>✔ Conserte vazamentos rapidamente.</li>
+                <li>✔ Regue plantas à noite.</li>
+            </ul>
+        </div>
+
+        <div class="pagina">
+            <h3>Todos podem ajudar</h3>
+
+            <p>
+                Cada pessoa pode contribuir para preservar a água. Pequenas atitudes,
+                quando praticadas diariamente, fazem uma enorme diferença para o meio ambiente.
+            </p>
+
+            <blockquote>
+                "Cada gota economizada hoje garante um futuro melhor para todos."
+            </blockquote>
+        </div>
+
+        <div class="pagina">
+            <h3>Conclusão</h3>
+
+            <p>
+                A água é essencial para a vida. Utilizar esse recurso de forma consciente
+                é responsabilidade de todos. Se cada pessoa fizer sua parte, será possível
+                garantir água de qualidade para as futuras gerações.
+            </p>
+
+            <h2>💙 Economize água. O planeta agradece!</h2>
+        </div>
+
+    </div>
+        </section>
+
+        <section class="card" id="infografico">
+    <h2>Infográfico</h2>
+
+    <div class="infografico">
+        <img src="Trabalho Infografico_page-0001.jpg" alt="Infográfico sobre desperdício de água">
+    </div>
+</section>
+
+        <section class="card" id="calculadora">
+            <h2>Calculadora de Consumo</h2>
+
+            <div class="grid">
+                <label>
+                    Pessoas
+                    <input type="number" id="pessoas" value="2">
+                </label>
+
+                <label>
+                    Banhos/dia
+                    <input type="number" id="banhos" value="2">
+                </label>
+
+                <label>
+                    Minutos por banho
+                    <input type="number" id="tempo" value="10">
+                </label>
+
+                <label>
+                    Descargas/dia
+                    <input type="number" id="descargas" value="5">
+                </label>
+
+                <label>
+                    Lavagens/semana
+                    <input type="number" id="lavagens" value="3">
+                </label>
+
+                <label>
+                    Lava carro?
+                    <select id="carro">
+                        <option value="0">Não</option>
+                        <option value="200">Sim</option>
+                    </select>
+                </label>
+
+                <label>
+                    Lava calçada?
+                    <select id="calcada">
+                        <option value="0">Não</option>
+                        <option value="180">Sim</option>
+                    </select>
+                </label>
+            </div>
+
+            <button onclick="calcular()">Calcular</button>
+
+            <div id="resultado" class="resultado"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Por:</p>
+        <h2>Estevan Lopes Hereck</h2>
+        <h2>Lucas Emanuel Mendes de Sá</h2>
+        <h2>Rafael Pagotti</h2>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
